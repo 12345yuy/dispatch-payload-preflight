@@ -1,0 +1,12 @@
+# Example configuration shape only. Never commit real hostnames, paths,
+# credential variable names, or channel details; keep the real file
+# (config.yaml) out of version control -- it is listed in .gitignore.
+required_sections:
+  - goal
+  - readonly_steps
+  - exec_steps
+  - boundaries
+  - evidence
+# A payload that mixes a real hostname with at least this many scanned
+# categories must be split before sending.
+split_category_threshold: 3

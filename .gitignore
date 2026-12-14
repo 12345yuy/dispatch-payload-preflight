@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+draft.local.md
+payload.local.txt
+config.yaml
